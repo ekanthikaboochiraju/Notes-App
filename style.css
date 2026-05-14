@@ -1,0 +1,42 @@
+body{
+  font-family: Arial;
+  background: #f4f4f4;
+}
+
+.container{
+  width: 400px;
+  margin: 50px auto;
+  text-align: center;
+}
+
+.input-box{
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input{
+  flex: 1;
+  padding: 10px;
+}
+
+button{
+  padding: 10px;
+  border: none;
+  background: blue;
+  color: white;
+  cursor: pointer;
+}
+
+.note{
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 5px;
+}
+
+.delete{
+  background: red;
+}
